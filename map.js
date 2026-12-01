@@ -631,7 +631,7 @@ var mapData = [
     "controller": "Freeland",
     "underInvasion": true,
     "hotspot": true,
-    "attackerColor": "#00008B"
+    "attackerColor": "#87f1ff"
   },
   {
     "id": "id69",
